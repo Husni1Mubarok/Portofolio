@@ -18,3 +18,5 @@ npm run dev
 Open http://localhost:3000.
 
 Edit `data/portfolio.ts` to change profile, timeline, project, certificate, award, and social-link content. Static media is served from `public/`.
+
+# Portofolio
