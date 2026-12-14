@@ -22,7 +22,7 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Husni Mubarok — Information Systems & Full-Stack Web Developer",
+  title: "Husni Mubarok",
   description:
     "Interactive personal portfolio of Husni Mubarok, Information Systems Student at UISI and Full-Stack Web Developer crafting scalable, high-craft web applications.",
   keywords: [
